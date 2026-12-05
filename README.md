@@ -47,7 +47,7 @@ Set these environment variables before launching the server:
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `WEBDAV_URL` | Base URL of the WebDAV server | `http://192.168.1.10:8080` |
+| `WEBDAV_URL` | Base URL of the WebDAV server | `http://your-webdav.example:8080` |
 | `WEBDAV_USER` | Username | `admin` |
 | `WEBDAV_PASS` | Password | `secret` |
 
@@ -111,8 +111,6 @@ zig build test --summary all
 
 All unit tests cover XML parsing, JSON-RPC dispatch, argument extraction, URL construction, percent-encoding, entity decoding, and HTTP method routing.
 
-## License
+## License and support
 
-MIT — see [LICENSE](LICENSE).
-
-<!-- mcp-name: io.github.vernonstinebaker/webdav-mcp -->
+This project is licensed under the MIT License (see LICENSE). The software is provided "as is", without warranty of any kind, including merchantability or fitness for a particular purpose. There is no guarantee of ongoing development, maintenance, or support.
